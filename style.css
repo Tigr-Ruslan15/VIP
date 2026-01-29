@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header {
+    padding: 50px 0px;
+    display: flex;
+    justify-content: space-around;
+    width: auto;
+    align-items: center;
+    text-align: center;
+    gap: 370px;
+    background-color: rgb(255, 255, 255);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.a1 {
+    display: flex;
+    width: 700px;
+    justify-content: space-between;
+    gap: 30px;
+    font-size: 25px;
+}
+a {
+    text-decoration: none;
+    color: black;
+}
+.ob {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+}
+.ob-text {
+    font-size: 30px;
+}
+
+
+
+
+
+#section2{
+    margin-top: 200px;
+}
+.ob2{
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    gap: 250px;
+}
+.ob-text2{
+    font-size: 30px;
+}
+.ob-a2{
+    padding-top: 30px;
+}
+.ob-a2-2{
+    text-decoration: none;
+    color: blue;
+}
+
+
+
+
+
+#section3{
+    margin-top: 200px;
+}
+.ob3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 180px;
+}
+.ob-text3{
+    font-size: 30px;
+}
+.ob-a3{
+    padding-top: 30px;
+}
+.ob-a3-3{
+    text-decoration: none;
+    color: blue;
+}
+
+
+
+
+
+#section4{
+margin-top: 200px;
+}
+.ob-text4{
+    display: flex ;
+    align-items: center;
+    justify-content: space-around;
+    width: 35%;
+    font-size: 30px;
+}
+.ob4vse{
+    display: flex ;
+    justify-content: center;
+    align-items: center;
+}
+.jb4-vse{
+}
+.ob4-1{
+    display: flex ;
+    justify-content: center;
+    padding-top: 100px;
+    font-size: 20px;
+    gap: 190px;
+}
+.ob4-2{
+    display: flex ;
+    justify-content: center;
+    padding-top: 100px;
+    font-size: 20px;
+    gap: 190px;
+}
+    
+
+
+
+
+#section5{
+    margin-top: 300px;
+    background-color: #EEEEEE;
+    
+}
+.form5{
+    padding: 80px ;
+}
+.ob-vse5{
+    display: flex ;
+    align-items: center;
+    justify-content:center;
+    gap: 250px;
+}
+.ob-text5{
+    font-size: 30px;
+}
+.ob-inpv{
+    display: flex;
+}
+.ob5-em{
+    width: 400px;
+    height: 60px;
+    font-size: 20px;
+    text-align: left;
+    border-radius: 1 ; 
+    border: 1 white;
+    padding-left: 20px;
+}
+
+.ob5-butt{
+    font-size: 20px;
+    height: 60px;
+    width: 100px;
+    border: 1px black;
+    background-color: blue;
+    color: rgb(255, 255, 255);
+}
+
+
+
+
+.footer-g{
+margin-top: 100px;
+height: 400px;
+}
+.fo1{
+display: flex;
+justify-content: center;
+gap: 195px;
+}
+.foot-img{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-right: 110px;
+}
